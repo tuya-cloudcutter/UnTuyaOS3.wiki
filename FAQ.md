@@ -1,7 +1,7 @@
 # UnTuyaOS3 FAQ
 
 * [What devices work with UnTuyaOS3](#what-devices-work-with-untuyaos3)
-* [Why is there no OpenBeken firmware for T1](why-is-there-no-openbeken-firmware-for-t1)
+* [Why is there no OpenBeken firmware for T1](#why-is-there-no-openbeken-firmware-for-t1)
 
 ## What devices work with UnTuyaOS3?
 
