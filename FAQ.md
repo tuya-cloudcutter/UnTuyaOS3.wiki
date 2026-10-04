@@ -5,7 +5,7 @@
 
 ## What devices work with UnTuyaOS3?
 
-There is no simple answer for this, as the knowledge required to know generally requires serial access to the device.  A wiki page for [Device Compatibility](Device-Compatibility) has been added, but for discussion about individual devices, please see the [discussions area](../../discussions).
+There is no simple answer for this, as the knowledge required to know generally requires serial access to the device.  A wiki page for [Device Compatibility](Device-Compatibility) has been added, but for discussion about individual devices, please see the [discussions area](../../discussions).  The short answer is most T1 (BK7238) devices, and a handful of specific BK7231N and RTL8720CF devices.
 
 ## Why is there no OpenBeken firmware for T1?
 
