@@ -5,7 +5,7 @@
 
 ## What devices work with UnTuyaOS3?
 
-There is no simple answer for this, as the knowledge required to know generally requires serial access to the device.  A wiki page for [Device Compatibility](Device-Compatibility) has been added, but for discussion about individual devices, please see the [discussions area](../../discussions)
+There is no simple answer for this, as the knowledge required to know generally requires serial access to the device.  A wiki page for [Device Compatibility](Device-Compatibility) has been added, but for discussion about individual devices, please see the [discussions area](../../discussions).
 
 ## Why is there no OpenBeken firmware for T1?
 
