@@ -45,10 +45,11 @@ RTL8720CF devices that might work with UnTuyaOS3:
 | firmware version | SDK | Device Type | Device Model/info |
 | --- | --- | --- | --- |
 | 1.0.12 | 3.5.3 | rtl8720cf_common_tcl_air_ty| Air Conditioners (Della Minisplit) |
+| 3.1.23 | 3.8.15 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
+| 3.1.69* (* unverivied) | 3.11.25 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
 
 RTL8720CF devices that are TuyaOS3 but do not work with UnTuyaOS3:
 | firmware version | SDK | Device Type | Device Model/info |
 | --- | --- | --- | --- |
 | various | Anything 3.3.# | various | various |
-| 3.1.23 | 3.8.15 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
-| 3.1.69* (* unverivied) | 3.11.25 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
+
