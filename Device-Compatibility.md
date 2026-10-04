@@ -1,1 +1,54 @@
 # Device Compatibility
+
+This is a loosely maintained knowledge base about the firmware and devices that may or may not work with UnTuyaOS3.  For discussion about an individual device, please see the [discussions area](../../discussions).
+
+## Technical overview
+
+Devices running TuyaOS V3 with SDK version >= 3.5 may potentially work with this exploit.  Versions below (3.3-3.4) do not have the OTA feature available to exploit.  Some early versions of 3.5 may also be missing the feature.  The feature has also been removed from select newer SDKs, 3.11.13 being a known specific version, may have had the OTA ability removed.
+
+There is now way to know if your device is running TuyaOS3 without serial access to the device, so there will be no easy way to determine it, especially for BK7231N and RTL8720CF, except by comparing to known firmware versions, though usually a firmware having a major version of 3 is a clue.  All T1 (BK7238) devices are TuyaOS3 with SDK 3.8 or higher.
+
+## T1 (BK7238)
+
+All devices are TuyaOS 3 with at least SDK 3.8+.  There are not currently any known that will not work.  This section will be updated if that information changes.
+
+## BK7231N
+
+Most BK7231N devices will not be capable as very few have TuyaOS 3, and most that do have SDKs that are too old.  Only a few devices are expected to possibly work, see the table below
+
+BK7231N devices that might work with UnTuyaOS3:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| 1.0.2 | 3.8.5 | oem_bk7231n_slide_strip_ty | RGBIC light strips |
+| 1.0.3 | 3.11.12 | WP3 | Gosund WP3 Plug |
+| 1.0.4 | 3.8.18 | oem_bk7231n_light_ty_v2 | Light Bulbs |
+| 1.0.22 | 3.8.19 | oem_bk7231n_light_ty_v2 | Light Bulbs |
+| 1.1.8 | 3.8.33 | oem_bk7231n_light_ty_v2 | Light Bulbs |
+| 1.1.10 | 3.8.33 | oem_bk7231n_light_ty_v2 | Light Bulbs |
+| 1.1.13 | 3.8.33 | oem_bk7231n_light_ty_v2 | Light Bulbs |
+| 2.0.4 | 3.7.1 | tuyaos_ele_energy_outlet | ELEGRP In-Wall energy monitoring outlet |
+| 3.1.16 | 3.8.17 | bk7231n_common_user_config_ty | TuyaMCU devices |
+| 3.1.17 | 3.8.18 | bk7231n_common_user_config_ty | TuyaMCU devices |
+| 3.1.28 | 3.11.1 | bk7231n_common_user_config_ty | TuyaMCU devices |
+
+BK7231N devices that are TuyaOS3 but do not work with UnTuyaOS3:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| various | Anything 3.3.# | various | various |
+| 3.1.42 | 3.11.13 | bk7231n_common_user_config_ty | TuyaMCU devices |
+
+## RTL8720CF
+
+Most RTL8720CF devices will not be capable as very few have TuyaOS 3, and most that do have SDKs that are too old.  Only a few devices are expected to possibly work, see the table below
+
+RTL8720CF devices that might work with UnTuyaOS3:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| 1.0.12 | 3.5.3 | rtl8720cf_common_tcl_air_ty| Air Conditioners (Della Minisplit) |
+
+RTL8720CF devices that are TuyaOS3 but do not work with UnTuyaOS3:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| various | Anything 3.3.# | various | various |
+| 3.1.23 | 3.8.15 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
+| 3.1.69* (* unverivied) | 3.11.25 | rtl8720cf_common_user_config_ty | TuyaMCU devices |
