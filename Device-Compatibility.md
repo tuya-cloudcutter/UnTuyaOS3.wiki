@@ -15,7 +15,9 @@ Most devices are TuyaOS 3 with at least SDK 3.8+ and less than 3.11.25 are suppo
 T1 devices that may be patched:
 | firmware version | SDK | Device Type | Device Model/info | Notes |
 | --- | --- | --- | --- | --- |
+| 1.1.6 | 3.11.35 | oem_t1_switch | Switches & Relays | Not confirmed yet, but likely patched |
 | 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | Not confirmed yet, but likely patched |
+| 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | Not confirmed yet, but likely patched |
 
 ## BK7231N
 
