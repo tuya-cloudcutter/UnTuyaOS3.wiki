@@ -10,7 +10,13 @@ There is now way to know if your device is running TuyaOS3 without serial access
 
 ## T1 (BK7238)
 
-All devices are TuyaOS 3 with at least SDK 3.8+.  There are not currently any known that will not work.  This section will be updated if that information changes.
+Most devices are TuyaOS 3 with at least SDK 3.8+ and less than 3.11.24
+
+T1 devices that may be patched:
+| firmware version | SDK | Device Type | Device Model/info | Notes |
+| --- | --- | --- | --- | --- |
+| 1.1.1 | 3.11.24 | oem_t1_irbox_mol_ty| IR repeaters | |
+| 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | Not confirmed yet, but likely patched |
 
 ## BK7231N
 
