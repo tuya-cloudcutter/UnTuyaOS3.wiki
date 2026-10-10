@@ -10,17 +10,73 @@ There is now way to know if your device is running TuyaOS3 without serial access
 
 ## T1 (BK7238)
 
-Most devices are TuyaOS 3 with at least SDK 3.8+ and less than 3.11.25 are supported.
+All Tuya T1 devices released have been SDK 3.8+, so all devices should be compatible up to SDK version 3.11.24, after which a potential gate was added.
 
-T1 devices that may be patched:
+An _incomplete_ list of T1 devices expected to work:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| 0.0.5 | 3.8.31 | oem_t1_irbox_mol_ty | IR Repeaters |
+| 0.0.8 | 3.11.11 | oem_t1_slide_strip_ty | RGBIC Light Strips |
+| 1.0.0 | 3.8.31 | oem_t1_plug | Plugs |
+| 1.0.0 | 3.11.12 | oem_t1_slide_strip_ty | RGBIC Light Strips |
+| 1.0.1 | 3.11.16 | t1_common_user_config_ir_ty | IR Repeaters or TuyaMCU devices with IR Remotes |
+| 1.0.2 | 3.8.31 | oem_t1_plug | Plugs |
+| 1.0.2 | 3.8.31 | oem_t1_irbox_mol_ty | IR Repeaters |
+| 1.0.2 | 3.11.12 | oem_t1_slide_strip_ty | RGBIC Light Strips |
+| 1.0.2 | 3.11.16 | oem_t1_cutout_self_switch | Circuit Breakers |
+| 1.0.3 | 3.11.16 | oem_t1_cutout_self_switch | Circuit Breakers |
+| 1.0.6 | 3.8.31 | oem_t1_light | Lights |
+| 1.0.6 | 3.11.11 | oem_t1_slide_strip_ty | RGBIC Light Strips |
+| 1.0.9 | 3.8.31 | oem_t1_light | Lights |
+| 1.0.11 | 3.8.31 | oem_t1_light | Lights |
+| 1.0.13 | 3.8.31 | oem_t1_light | Lights |
+| 1.0.17 | 3.8.31 | oem_t1_light | Lights |
+| 1.0.21 | 3.11.11 | oem_t1_light | Lights |
+| 1.0.23 | 3.11.12 | oem_t1_light | Lights |
+| 1.1.0 | 3.11.16 | oem_t1_cutout_self_switch | Circuit Breakers |
+| 1.1.4 | 3.8.31 | oem_t1_switch | Switches & Relays |
+| 1.1.4 | 3.8.31 | oem_t1_plug | Plugs |
+| 1.1.6 | 3.8.31 | oem_t1_plug | Plugs |
+| 1.1.9 | 3.8.31 | oem_t1_switch | Switches & Relays |
+| 3.0.22 | 3.11.11 | t1_common_user_config_ty | TuyaMCU devices |
+
+
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+|  | 3. |  |  |
+
+
+T1 devices that may be patched (if you verify they are unpatched, please move them to the table above):
 | firmware version | SDK | Device Type | Device Model/info | Notes |
 | --- | --- | --- | --- | --- |
-| 1.0.37 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | Not confirmed yet, but likely patched |
-| 1.0.50 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | Not confirmed yet, but likely patched |
-| 1.0.81 | 3.11.35 | oem_t1_light_ty | Bulbs | Not confirmed yet, but likely patched |
-| 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | Not confirmed yet, but likely patched |
-| 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | Not confirmed yet, but likely patched |
-| 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | Not confirmed yet, but likely patched |
+| 1.0.10 | 3.11.24 | oem_t1_slide_strip_ty | RGBIC Light Strips | * |
+| 1.0.13 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips | * |
+| 1.0.14 | 3.11.31 | oem_t1_strip_ty | RGB Light Strips | * |
+| 1.0.28 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
+| 1.0.37 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
+| 1.0.43 | 3.11.24 | oem_t1_light | Lights | * |
+| 1.0.50 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
+| 1.0.51 | 3.11.31 | oem_t1_light | Lights | * |
+| 1.0.76 | 3.11.34 | oem_t1_light_ty | Bulbs | * |
+| 1.0.81 | 3.11.35 | oem_t1_light_ty | Bulbs | ** |
+| 1.1.1 | 3.11.24 | oem_t1_irbox_mol_ty | IR Repeaters | * |
+| 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | ** |
+| 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | ** |
+| 1.1.9 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
+| 1.2.1 | 3.11.24 | oem_t1_irbox_mol_ty | IR Repeaters | * |
+| 1.2.3 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
+| 1.2.5 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
+| 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | ** |
+
+* = Not confirmed, but likely _not_ patched
+** = Not confirmed, but likely _is_ patched
 
 ## BK7231N
 
