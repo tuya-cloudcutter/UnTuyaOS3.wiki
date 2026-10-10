@@ -8,6 +8,8 @@ Devices running TuyaOS V3 with SDK version >= 3.5 may potentially work with this
 
 There is now way to know if your device is running TuyaOS3 without serial access to the device, so there will be no easy way to determine it, especially for BK7231N and RTL8720CF, except by comparing to known firmware versions, though usually a firmware having a major version of 3 is a clue.  All T1 (BK7238) devices are TuyaOS3 with SDK 3.8 or higher.
 
+***
+
 ## T1 (BK7238)
 
 All Tuya T1 devices released have been SDK 3.8+, so all devices should be compatible up to SDK version 3.11.24, after which a potential gate was added.
@@ -62,8 +64,10 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.2.5 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
 | 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | ** |
 
-* = Not confirmed, but likely _not_ patched
-** = Not confirmed, but likely _is_ patched
+\* = Not confirmed, but likely _not_ patched
+\** = Not confirmed, but likely _is_ patched
+
+***
 
 ## BK7231N
 
@@ -89,6 +93,8 @@ BK7231N devices that are TuyaOS3 but do not work with UnTuyaOS3:
 | --- | --- | --- | --- |
 | various | Anything 3.3.# | various | various |
 | 3.1.42 | 3.11.13 | bk7231n_common_user_config_ty | TuyaMCU devices |
+
+***
 
 ## RTL8720CF
 
