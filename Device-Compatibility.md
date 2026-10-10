@@ -40,19 +40,6 @@ An _incomplete_ list of T1 devices expected to work:
 | 1.1.9 | 3.8.31 | oem_t1_switch | Switches & Relays |
 | 3.0.22 | 3.11.11 | t1_common_user_config_ty | TuyaMCU devices |
 
-
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-|  | 3. |  |  |
-
-
 T1 devices that may be patched (if you verify they are unpatched, please move them to the table above):
 | firmware version | SDK | Device Type | Device Model/info | Notes |
 | --- | --- | --- | --- | --- |
