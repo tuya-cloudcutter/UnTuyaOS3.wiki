@@ -64,7 +64,7 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.2.5 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
 | 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | ** |
 
-\* = Not confirmed, but likely _not_ patched
+\* = Not confirmed, but likely _not_ patched  
 \** = Not confirmed, but likely _is_ patched
 
 ***
