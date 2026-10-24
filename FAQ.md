@@ -3,6 +3,7 @@
 * [What devices work with UnTuyaOS3?](#what-devices-work-with-untuyaos3)
 * [Why is there no OpenBeken firmware for T1?](#why-is-there-no-openbeken-firmware-for-t1)
 * [How do I put my device into slow-blink AP mode?](#how-do-i-put-my-device-into-slow-blink-ap-mode)
+* [Is it possible to backup the firmware first?](#is-it-possible-to-back-up-the-firmware-first)
 
 ## What devices work with UnTuyaOS3?
 
@@ -32,5 +33,13 @@ Some devices allow you to go straight to `AP Mode` by doing the off/on process 6
 See https://support.tuya.com/en/help/_detail/K9hut3w10nby8 for more information.
 
 If you are unsure of the reset procedure and the device already has a profile, you can view the profile at https://upk.libretiny.eu/ and search the input data for `rstnum`, which will indicate either how many times you must power cycle or how many seconds you must hold a button to switch between join modes.
+
+---
+
+## Is it possible to back up the firmware first?
+
+Not via wireless methods, at least not on bk72xx platforms.  Tuya-Convert allowed backups because ESP8266 had an OTA1/OTA2 partition layout, but bk72xx have a dedicated application and OTA partition, which means the old app does not survive a successful OTA process to later backup.  Tuya-Convert flashed an intermediate app that would read the inactive partition.  If having a backup is critical, you should do it via a serial dump.
+
+For RTL8720CF, you can read the inactive partition if you flash ESPHome-kickstart, which has flash-reading functions built in, though tooling may currently only support storage area extraction, you can manually request larger ranges, see the hub_api external component if that is functionality you need.  As soon as you do a subsequent OTA, both partitions will have been overridden and backup would no longer be possible.
 
 ---
