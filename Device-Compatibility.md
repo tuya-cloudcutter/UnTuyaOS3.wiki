@@ -53,6 +53,7 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.0.43 | 3.11.24 | oem_t1_light | Lights | * |
 | 1.0.50 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.51 | 3.11.31 | oem_t1_light | Lights | * |
+| 1.0.60 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.76 | 3.11.34 | oem_t1_light_ty | Bulbs | * |
 | 1.0.81 | 3.11.35 | oem_t1_light_ty | Bulbs | ** |
 | 1.1.1 | 3.11.24 | oem_t1_irbox_mol_ty | IR Repeaters | * |
