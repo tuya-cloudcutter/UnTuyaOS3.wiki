@@ -35,6 +35,7 @@ An _incomplete_ list of T1 devices expected to work:
 | 1.0.17 | 3.8.31 | oem_t1_light | Lights |
 | 1.0.21 | 3.11.11 | oem_t1_light | Lights |
 | 1.0.23 | 3.11.12 | oem_t1_light | Lights |
+| 1.0.51 | 3.11.31 | oem_t1_light | Lights |
 | 1.1.0 | 3.11.16 | oem_t1_cutout_self_switch | Circuit Breakers |
 | 1.1.4 | 3.8.31 | oem_t1_switch | Switches & Relays |
 | 1.1.4 | 3.8.31 | oem_t1_plug | Plugs |
@@ -52,7 +53,6 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.0.37 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.43 | 3.11.24 | oem_t1_light | Lights | * |
 | 1.0.50 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
-| 1.0.51 | 3.11.31 | oem_t1_light | Lights | * |
 | 1.0.60 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.76 | 3.11.34 | oem_t1_light_ty | Bulbs | * |
 | 1.0.81 | 3.11.35 | oem_t1_light_ty | Bulbs | ** |
