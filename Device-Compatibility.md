@@ -60,6 +60,7 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | ** |
 | 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | ** |
 | 1.1.9 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
+| 1.1.17 | 3.11.35 | oem_t1_plug | Plugs | ** |
 | 1.2.1 | 3.11.24 | oem_t1_irbox_mol_ty | IR Repeaters | * |
 | 1.2.3 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
 | 1.2.5 | 3.11.31 | oem_t1_switch | Switches & Relays | * |
