@@ -49,6 +49,7 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.0.10 | 3.11.24 | oem_t1_slide_strip_ty | RGBIC Light Strips | * |
 | 1.0.13 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips | * |
 | 1.0.14 | 3.11.31 | oem_t1_strip_ty | RGB Light Strips | * |
+| 1.0.24 | 3.11.35 | oem_t1_strip_ty | RGB Light Strips | ** |
 | 1.0.28 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.37 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.43 | 3.11.24 | oem_t1_light | Lights | * |
