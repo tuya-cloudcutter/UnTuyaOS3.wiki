@@ -4,7 +4,7 @@ This is a loosely maintained knowledge base about the firmware and devices that 
 
 ## Technical overview
 
-Devices running TuyaOS V3 with SDK version >= 3.5 may potentially work with this exploit.  Versions below (3.3-3.4) do not have the OTA feature available to exploit.  Some early versions of 3.5 may also be missing the feature.  The feature has also been removed from select newer SDKs, 3.11.13 being a known specific version, may have had the OTA ability removed.
+Devices running TuyaOS V3 with SDK version >= 3.5 may potentially work with this exploit.  Versions below (3.3-3.4) do not have the OTA feature available to exploit.  Some early versions of 3.5 may also be missing the feature.  The feature has also been gated/removed from select newer SDKs, 3.11.13 (BK7231N) and 3.11.35 (T1) being known specific versions, and likely newer versions as well.
 
 There is now way to know if your device is running TuyaOS3 without serial access to the device, so there will be no easy way to determine it, especially for BK7231N and RTL8720CF, except by comparing to known firmware versions, though usually a firmware having a major version of 3 is a clue.  All T1 (BK7238) devices are TuyaOS3 with SDK 3.8 or higher.
 
