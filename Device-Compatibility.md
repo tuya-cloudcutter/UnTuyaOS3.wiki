@@ -31,6 +31,7 @@ An _incomplete_ list of T1 devices expected to work:
 | 1.0.6 | 3.11.11 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.9 | 3.8.31 | oem_t1_light | Lights |
 | 1.0.10 | 3.11.24 | oem_t1_strip_ty | RGB Light Strips |
+| 1.0.10 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.11 | 3.8.31 | oem_t1_light | Lights |
 | 1.0.13 | 3.8.31 | oem_t1_light | Lights |
 | 1.0.13 | 3.11.31 | oem_t1_slide_strip_ty | RGBIC Light Strips |
