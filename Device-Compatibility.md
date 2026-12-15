@@ -67,6 +67,7 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | ** |
 | 1.1.17 | 3.11.35 | oem_t1_plug | Plugs | ** |
 | 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | ** |
+| 3.0.95 | 3.11.35 | t1_common_user_config_ty | TuyaMCU devices | ** |
 
 \* = Not confirmed, but likely _not_ patched  
 \** = Not confirmed, but likely _is_ patched
