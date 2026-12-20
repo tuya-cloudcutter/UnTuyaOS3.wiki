@@ -63,7 +63,6 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 | 1.0.60 | 3.11.35 | oem_t1_slide_strip_ty | RGBIC Light Strips | ** |
 | 1.0.76 | 3.11.34 | oem_t1_light_ty | Bulbs | * |
 | 1.0.81 | 3.11.35 | oem_t1_light_ty | Bulbs | ** |
-| 1.1.8 | 3.11.35 | oem_t1_plug | Plugs | ** |
 | 1.1.8 | 3.11.35 | oem_t1_cutout_self_switch | Circuit Breakers | ** |
 | 1.1.17 | 3.11.35 | oem_t1_plug | Plugs | ** |
 | 1.2.13 | 3.11.35 | oem_t1_switch | Switches & Relays | ** |
@@ -71,6 +70,11 @@ T1 devices that may be patched (if you verify they are unpatched, please move th
 
 \* = Not confirmed, but likely _not_ patched  
 \** = Not confirmed, but likely _is_ patched
+
+T1 devices that are confirmed patched:
+| firmware version | SDK | Device Type | Device Model/info |
+| --- | --- | --- | --- |
+| 1.1.8 | 3.11.35 | oem_t1_plug | Plugs |
 
 ***
 
